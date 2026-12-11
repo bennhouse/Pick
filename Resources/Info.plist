@@ -6,38 +6,6 @@
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
 	<string>Pick</string>
-	<key>CFBundleExecutable</key>
-	<string>Pick</string>
-	<key>CFBundleIconFile</key>
-	<string>AppIcon</string>
-	<key>CFBundleIdentifier</key>
-	<string>local.pick.Pick</string>
-	<key>CFBundleName</key>
-	<string>Pick</string>
-	<key>CFBundlePackageType</key>
-	<string>APPL</string>
-	<key>CFBundleShortVersionString</key>
-	<string>1.0</string>
-	<key>CFBundleVersion</key>
-	<string>1</string>
-	<key>LSApplicationCategoryType</key>
-	<string>public.app-category.photography</string>
-	<key>LSMinimumSystemVersion</key>
-	<string>15.0</string>
-	<key>NSHighResolutionCapable</key>
-	<true/>
-	<key>NSPrincipalClass</key>
-	<string>NSApplication</string>
-	<key>NSRemovableVolumesUsageDescription</key>
-	<string>Pick opens the photos on your memory cards.</string>
-	<key>NSDesktopFolderUsageDescription</key>
-	<string>Pick shows and organizes the photos you open from the Desktop.</string>
-	<key>NSDocumentsFolderUsageDescription</key>
-	<string>Pick shows and organizes the photos you open from Documents.</string>
-	<key>NSDownloadsFolderUsageDescription</key>
-	<string>Pick shows and organizes the photos you open from Downloads.</string>
-	<key>NSNetworkVolumesUsageDescription</key>
-	<string>Pick shows and organizes the photos you open from network drives.</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -55,5 +23,37 @@
 			</array>
 		</dict>
 	</array>
+	<key>CFBundleExecutable</key>
+	<string>Pick</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.pick.Pick</string>
+	<key>CFBundleName</key>
+	<string>Pick</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.photography</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Pick shows and organizes the photos you open from the Desktop.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Pick shows and organizes the photos you open from Documents.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Pick shows and organizes the photos you open from Downloads.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Pick shows and organizes the photos you open from network drives.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Pick opens the photos on your memory cards.</string>
 </dict>
 </plist>

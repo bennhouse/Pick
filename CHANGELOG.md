@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1
 
 - Studio Matte look (the suite's standard for professional apps): one dark, opaque theme of neutral greys with white text, never the system blue or a focus ring. No title bar: a 40 pt top bar with round symbol buttons (same buttons and order as the old toolbar), the folder name in the middle.
 - Viewer background as in Lightroom Classic: right-click the empty area around the photo for Black, Grey 13%, Mid Grey, Light Grey or White (kept in the settings; the matte well 0.06 until one is chosen). The photo has no shadow or border.
