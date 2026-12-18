@@ -2,6 +2,8 @@
 
 # Pick
 
+**Status:** Stable · part of [Selfmade Utilities](https://github.com/bennhouse)
+
 Pick is a fast photo culler for macOS Sequoia, in the suite's dark Studio Matte look: open a folder or a memory card, go through the shots with the arrow keys, flag, rate and label them from the keyboard, check focus at 100 %, then copy or move the picks and send the rejects to the Trash. It never demosaics a RAW to show it: it shows the JPEG the camera stored inside the file, so changing photo takes a few milliseconds.
 
 ## Culling
